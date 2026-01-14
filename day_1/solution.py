@@ -3,7 +3,7 @@ import re
 current_pos = 50
 solution_2 = 0
 pattern = re.compile((r'^([RL]?)(\d+)$'))
-with open('input_1.txt', 'r') as file: 
+with open('input.txt', 'r') as file: 
     for line in file: 
         processed = line.strip().upper()
         match = pattern.match(processed)
